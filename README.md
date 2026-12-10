@@ -62,10 +62,7 @@
         <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="25px"> Connect with me: <br> <br>
         <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" width="17" height="17" alt="Gmail logo"/>
         <img width="1" />
-        Email - <a href="mailto:jhonmarloutobello0@gmail.com">jhonmarloutobello0@gmail.com</a> <br>
-        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968771.png" width="17" height="17" alt="Messenger logo"/> 
-        <img width="1" />
-        Messenger - <a href="https://www.messenger.com/t/jmtobello">Send me a message</a> <br>
+        Email - <a href="mailto:jhonmarloutobello0@gmail.com">jmtobello13@gmail.com</a> <br>
         <img src="https://cdn-icons-png.flaticon.com/512/2504/2504923.png" width="17" height="17" alt="Linkedin logo"/>
         <img width="1" />
         Linkedin - <a href="https://www.linkedin.com/in/jhon-marlou-tobello-062b2925a/">Get in touch with me</a> <br>
