@@ -19,9 +19,6 @@
 
 ### <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="25px"> Socials:
 <div align="left">
-  <a href="https://www.facebook.com/jmtobello" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/2504/2504903.png" width="40" height="40" alt="facebook logo"/>
-  </a>
   <a href="https://www.instagram.com/senpai_marlou/" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="40" height="40" alt="instagram logo"/>
   </a>
